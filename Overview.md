@@ -1,0 +1,18 @@
+Madame MiamMiam'sM Music player is a simple MP3 player.
+
+# Features
+
+1. Read MP3
+2. Read and Edit Tags using Taglib
+3. Customize everything: User Interface, Covers, Shortcuts, Buttons, Themes
+4. Fast and reliable
+
+# Screenshots
+Below is the general overview of Madame MiamMiam's Music Player. On the left side there your music library, and on the right side you can manage playlists.
+![General overview](images/general overview.png)
+
+In the options dialog, you can customize the library, the language of the software, every shortcuts, and the playback.
+![Customize options](images/options-library.png)
+
+In the appearance dialog, you can customize almost everything: colors, fonts, covers, buttons, and so on.
+![Customize the look and feel](images/customize-colors.png)
