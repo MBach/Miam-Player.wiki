@@ -11,6 +11,9 @@ Madame MiamMiam'sM Music player is a simple MP3 player.
 Below is the general overview of Madame MiamMiam's Music Player. On the left side there your music library, and on the right side you can manage playlists.
 ![General overview](images/general overview.png)
 
+You can also re-tag or rename MP3 by right-clicking on some files or directories in the library on your left. Then, a tag editor is opening and replaces your playlists (they are still there of course):
+![Tag editor](images/tag editor.png)
+
 In the options dialog, you can customize the library, the language of the software, every shortcuts, and the playback.
 ![Customize options](images/options-library.png)
 
