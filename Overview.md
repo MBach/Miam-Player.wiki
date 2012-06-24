@@ -15,4 +15,4 @@ In the options dialog, you can customize the library, the language of the softwa
 ![Customize options](images/options-library.png)
 
 In the appearance dialog, you can customize almost everything: colors, fonts, covers, buttons, and so on.
-![Customize the look and feel](images/![Customize options](images/options-library.png))
+![Customize the look and feel](images/customize-colors.png)
