@@ -1,3 +1,3 @@
 The general class diagram:
 
-(picture)
+![General Class diagram](images/diagrams/general class diagram.png)
