@@ -1,8 +1,8 @@
 This page will explain how to build Miam-Player on Windows with Qt Creator.
 
-First, download and install Qt : http://qt-project.org/downloads
+First, download and install Qt : http://qt-project.org/downloads. Choose a release built with MSVC 2013 because TagLib was built with it (the final software is way faster than MinGW, and lots of audio functionalities are not working (it might change in the future)).
 
-Miam-Player has one dependency: [TagLib](http://taglib.github.io/). When you have cloned this project, the taglib library was precompiled for both 32 and 64 bits releases of Windows.
+Miam-Player has one external dependency: [TagLib](http://taglib.github.io/). When you have cloned this project, the taglib library was precompiled for both 32 and 64 bits releases of Windows.
 
 You don't need to compile it. But you can if you want to.
 ## Set up Qt Creator
