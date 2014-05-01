@@ -1,6 +1,6 @@
 How can I build this software from scratch?
 
-The first to do is to set up your environment.
+The first thing to do is to set up your environment.
 
 ![Windows](http://mbach.github.io/Miam-Player/images/8.png) [[Windows users|build Miam-Player for Windows]]
 
