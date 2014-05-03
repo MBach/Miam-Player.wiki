@@ -10,5 +10,5 @@ When the player is showing for the first time, it is represented by the followin
 
 Otherwise, library is loaded from a local database described in this page: [[Load a database]]. Its sequence diagram:
 
-![Init the MainWindow class](images/sequence_diagrams/init_MainWindow_2png)
+![Init the MainWindow class](images/sequence_diagrams/init_MainWindow_2.png)
 
