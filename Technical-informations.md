@@ -8,4 +8,4 @@ Theses pages are for developers. A good background in software engineering is hi
 [Class diagram](Class-diagram)
 
 ### Some questions you can have
-1. [[How do create a library of audio files?|create a library]]
+1. [[How do you create a library of audio files?|create a library]]
