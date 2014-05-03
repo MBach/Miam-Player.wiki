@@ -6,9 +6,9 @@ Empty folders are automatically unchecked.
 
 When the player is showing for the first time, it is represented by the following [sequence diagram](http://en.wikipedia.org/wiki/Sequence_diagram):
 
-![Init the MainWindow class](images/init_MainWindow_1.png)
+![Init the MainWindow class](images/sequence_diagrams/init_MainWindow_1.png)
 
 Otherwise, library is loaded from a local database described in this page: [[Load a database]]. Its sequence diagram:
 
-![Init the MainWindow class](images/init_MainWindow_2png)
+![Init the MainWindow class](images/sequence_diagrams/init_MainWindow_2png)
 
