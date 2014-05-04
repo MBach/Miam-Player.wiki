@@ -1,11 +1,16 @@
-Madame MiamMiam'sM Music player is a simple MP3 player.
+Miam-Player is a simple — but powerful — Audio Player which plays MP3, Flac, M4A, Ogg Vorbis and more.
 
 # Features
 
-1. Read MP3
-2. Read and Edit Tags using Taglib
-3. Customize everything: User Interface, Covers, Shortcuts, Buttons, Themes
-4. Fast and reliable
+1. Easy to use
+2. [[Fully customizable|Using Miam-Player: Customization]]: themes, icons, fonts, colors, size of items, etc
+3. [[Read and Edit tags|Using Miam-Player: Tag Editor]] inside the player (including cover). Do it by batch or by single file
+4. [["Jump to" bar|Using Miam-Player: Jump-To feature]] to navigate quickly in your library
+5. Support [[drag & drop|Using Miam-Player: Drag & Drop]] from your filesystem to the player. Also, drag from one playlist to another
+6. [[Nice built-in file explorer|Using Miam-Player: File Explorer]] in case your files where not tagged properly
+7. [[Plugin system]] to extend possibilites of the player: on Windows 7 and 8, support thumbnails buttons to control the player, progress bar, overlay icon
+8. Cross-platform: Windows, Linux, OS X
+9. And fast!
 
 # Screenshots
 Below is the general overview of Madame MiamMiam's Music Player. On the left side there your is music library, and on the right side you can manage playlists.
