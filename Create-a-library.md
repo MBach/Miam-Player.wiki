@@ -12,3 +12,7 @@ Otherwise, library is loaded from a local database described in this page: [[Loa
 
 ![Init the MainWindow class](images/sequence_diagrams/init_MainWindow_2.png)
 
+Suppose One has clicked on the **Apply** button to add these 10 folders to the library. This is how files are scanned and added:
+
+![Search and add audio files to library](images/sequence_diagrams/create_library.png)
+
