@@ -1,8 +1,10 @@
 The general class diagram:
 
 The picture is very big, so it won't be displayed correctly unless you have a 8K monitor
+
+**Warning: this class diagram is outdated.**
 ![General Class diagram](images/diagrams/general class diagram.png)
-Direct link: [General Class Diagram](https://github.com/MBach/Madame-Miam-Miam-Music-Player/wiki/images/diagrams/general%20class%20diagram.png)
+Direct link: [General Class Diagram](images/diagrams/general%20class%20diagram.png)
 
 As in Qt Creator:
 * ![slots](images/diagrams/slot.png) is the symbol for a slot
