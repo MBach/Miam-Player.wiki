@@ -57,3 +57,12 @@ Next steps are pretty strait forward. Launch the GUI in sudo mode. Binairies wil
 Open the MiamProject.pro file in `~/Miam-Player/code/MiamProject.pro`. Create and select the folder `~/Miam-Player-build-x64` for building.
 
 Click on the green icon **Execute**. It should be quite simple now: the compiler should build, link and execute the player. _True story bro_
+
+## It's not working!
+Let's assume that Miam-Player is launching, and you could add folders to your library. Unfortunately, when you double click on every file in your current playlist, nothing is happening. You can see in the console the following message:
+
+`Warning: "No decoder available for type 'audio/mpeg' « audio/mpeg, mpegversion=(int)1, mpegaudioversion=(int)1, layer=(int)3, rate=(int)44100, channels=(int)2, parsed=(boolean)true »." `
+
+This is happening when you don't have installed a proper decoder. On a clean Ubuntu, it might happen if you didn't enable MP3 support during installation process. More over, you probably don't have any output in other audio players, not just for Miam-Player.
+
+To fix it, in synaptic, you need to install `gstreamer0.10-fluendo-mp3`
