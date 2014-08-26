@@ -1,1 +1,0 @@
-[[Build|How to build Miam Player]] — [[Download|https://sourceforge.net/projects/miammusicplayer/files/?source=navbar]] — [[How to use]] — [[Specs|Technical informations]]
