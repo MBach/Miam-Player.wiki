@@ -1,1 +1,2 @@
-[Official wiki here] (http://miam-player.org/wiki/index.php?title=Main_Page)
+[Gallery](../Gallery)
+
